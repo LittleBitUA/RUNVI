@@ -1,81 +1,111 @@
-# RUNVI
+# RUNVI — Parkour & Freerunning Mod for GTA VI
 
-**Аркадний паркур для одиночної гри в GTA VI через Tequila та VISE.**
+**A working, playable experimental parkour and freerunning mod for Grand Theft Auto VI single-player on Windows, powered by Tequila and VISE.**
 
-[English](README.en.md) · [Усі команди](docs/Guide.uk.txt) · [Результати перевірок](reports/QA_0351.md)
+![Version](https://img.shields.io/badge/version-0.35.1-blue)
+![Development](https://img.shields.io/badge/status-early%20development-orange)
+![Platform](https://img.shields.io/badge/platform-Windows-blue)
+![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
 
-Відштовхнися від парапету, зроби сальто й натисни перекат перед приземленням. У RUNVI можна поєднувати рухи під час бігу й призначати кожному трюку окрему кнопку. Для стрибків зі стін, країв дахів і трамплінів потрібна відповідна поверхня.
+**English** | [Українська](README.uk.md)
 
-![Українське меню RUNVI з вибраним режимом FreeRunning](docs/images/modes.png)
+[Download RUNVI](https://github.com/LittleBitUA/RUNVI/releases) · [Report a bug](https://github.com/LittleBitUA/RUNVI/issues) · [Contribute](https://github.com/LittleBitUA/RUNVI/pulls)
 
-## Який файл завантажити
+## Current Development Status
 
-У розділі **Releases → v0.35.1 → Assets** вибери потрібний архів.
+> [!IMPORTANT]
+> RUNVI is a functional and playable mod, but it is still in early development. The current animations are rough, some movements look unnatural, and animation transitions need significant improvements.
 
-| Файл | Вміст |
-| --- | --- |
-| **RUNVI_0.35.1_Windows.zip** | Мод, 108 файлів анімацій, інсталятор і посібник |
-| RUNVI_0.35.1_Previews.zip | Демо меню й покадровий переглядач для браузера |
-| RUNVI_0.35.1_SHA256SUMS.txt | Контрольні суми обох архівів |
+The core parkour system works. However, the project is far from its intended level of visual quality and gameplay polish.
 
-**Статус — попередній випуск.** Збірка пройшла автоматичні перевірки. Роботу цієї версії в Tequila з фізичним DualSense ще потрібно підтвердити.
+Our goal is to build a responsive, enjoyable and visually convincing parkour system that feels like a natural extension of GTA VI.
 
-## Встановлення
+## Help Wanted — Animators and Modders Welcome!
 
-1. Закрий гру. Встанови [VISE для Windows](https://github.com/letilav0/VISE/releases/latest) із Luau, VFS і VISE Menu. Ці компоненти постачає проєкт VISE.
-2. Розпакуй архів Windows в окрему папку. Відкрий у ній PowerShell.
-3. Заміни приклад шляху на папку, де поряд лежать **tequila.exe** і **vise_core.dll**. Якщо є другий виконуваний файл у папці native, вибери папку з активним VISE.
+**Animation quality is currently our biggest challenge.**
+
+We are looking for people with experience in GTA modding, animation development, character movement systems and game scripting who would like to help improve RUNVI.
+
+We would particularly appreciate help with:
+
+- Improving existing parkour and freerunning animations.
+- Creating new, more natural animations.
+- Animation blending and smooth transitions.
+- Root motion and movement synchronization.
+- Wall interactions, vaults and obstacle detection.
+- Landing, rolling and recovery animations.
+- VISE and Luau scripting.
+- Controller compatibility.
+- Gameplay testing and performance improvements.
+
+Even if you are not a developer, you can still help by sharing gameplay recordings, reporting bugs, testing different configurations or suggesting improvements.
+
+If you know how to improve any part of RUNVI, please get involved!
+
+[Open an issue](https://github.com/LittleBitUA/RUNVI/issues) or [submit a pull request](https://github.com/LittleBitUA/RUNVI/pulls).
+
+**Let's build a better parkour system together.**
+
+## About RUNVI
+
+RUNVI introduces arcade-style parkour, freerunning, tricking and acrobatic movement to GTA VI.
+
+The project focuses on giving players more freedom of movement through customizable tricks, movement modes and controller support.
+
+Chain a vault into a flip and time a roll before landing. Each move has a separate binding. Walls, ledges, vaults and water entries depend on the surrounding geometry. Choose Parkour, FreeRunning, Tricking, Wall Flips or your own User Mode.
+
+![Mode selection with Ukrainian text](docs/images/modes.png)
+
+**v0.35.1 is an experimental pre-release.** The scripts and animation packs have been checked offline. Gameplay in Tequila and a physical DualSense still need confirmation for this build.
+
+## Install
+
+1. Close the game. Install [VISE for Windows](https://github.com/letilav0/VISE/releases/latest) with Luau, VFS and VISE Menu.
+2. In **Releases → v0.35.1 → Assets**, download **RUNVI_0.35.1_Windows.zip**. Extract it to a separate folder. The optional **RUNVI_0.35.1_Previews.zip** contains two offline browser previews. Verify both downloads with **RUNVI_0.35.1_SHA256SUMS.txt**.
+3. Open PowerShell in the extracted Windows package. Replace the example path with the folder containing both **tequila.exe** and **vise_core.dll**.
 
 ~~~powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Install-RUNVI.ps1" -GameRoot "D:\Games\Tequila"
 ~~~
 
-Інсталятор звірить SHA-256 усіх 117 файлів моду й збереже замінені файли в **%LOCALAPPDATA%\RUNVI\Backups**. Збережи шлях до резервної копії, який він виведе.
+The installer checks 117 files before copying them and backs up replaced files to **%LOCALAPPDATA%\RUNVI\Backups**. Keep the printed backup path.
 
-4. Завантаж збереження й натисни **Home**. Увімкни Num Lock, відкрий меню через **Num8**. Для української мови вибери **Display → Language / Мова → Enter**.
+4. Load a save and press **Home** once. Enable Num Lock, then open the menu with **Numpad 8**. English is the default. Choose **Display → Language / Мова** to change it.
 
-## Перші трюки
+## Controls
 
-| Режим | Що спробувати з розкладкою FRS Keys |
-| --- | --- |
-| Parkour | **Q** для Monkey перед низьким парапетом, **C** для перекату перед приземленням |
-| FreeRunning | **8** для сальто вперед, **1** для сальто назад, **L** для Gainer, **N** для Superman |
-| Tricking | На рівній вільній ділянці спробуй рондат **T**, фляк **1** і подвійне сальто назад **2** |
-| Wall Flips | Розбіжися в напрямку вертикальної стіни. Доступні команди видно в меню |
-| User Mode | Збери власну розкладку з рухів різних режимів |
+- **Numpad 5** switches modes. **Numpad 0** cancels a move. Use the top number row for tricks.
+- With FRS Keys on, try **8** for a front flip, **1** for a backflip, **L** for Gainer and **N** for Superman in FreeRunning. In Parkour, press **Q** near a low rail for Monkey and **C** just before landing for a roll.
+- Hold **Create** on DualSense. **L1** is an alternative with GameInput and L1 GameInput enabled. Press **Delete** on the keyboard to switch between Create and Touchpad. Some backends cannot detect Touchpad clicks.
+- With the modifier held, press **L3 + R3** together for the menu. In FreeRunning, **R2** starts a front flip, **L2** a backflip, **R1 + L2** a Gainer and **R1 + R2** a Superman.
+- In the menu, press **Tab** or **L1 / R1** to change tabs, **Space / Square** to edit bindings, **Enter / Cross** to confirm and **Esc / Circle** to go back. **System** controls rumble. **Display** controls the HUD, previews, water entries and springboards.
 
-Цифри трюків розташовані у верхньому ряду клавіатури. **Num5** змінює режим, **Num0** скасовує рух. Параметри стрибків у воду й трамплінів є у вкладці **Вигляд**. Вони діють за наявності відповідної опори й достатньої глибини.
+![Bindings for both devices with a move preview](docs/images/controls.png)
 
-![Сторінка керування з мініатюрою Superman та комбінаціями GameInput](docs/images/controls.png)
+## Troubleshooting
 
-### DualSense
+For an invisible menu, check VISE Menu and the overlay. For animation-only or jump-only behavior, check that both Numpad 4 and Numpad 6 diagnostic modes are off and Direct Launch is enabled. Low frame rates and uneven landing surfaces may cause a move to be rejected.
 
-Утримуй **Create** та натисни кнопку трюку. У GameInput за ввімкненого параметра **L1 GameInput** можна тримати **L1**. Клавіша **Delete** перемикає Create і натискання тачпада. Деякі драйвери не передають натискання тачпада.
+To roll back, close the game, remove the new **scripts/runvi_30.luau** and copy the contents of the backup folder into the same game root. Files that did not exist before installation have no backup. Remove only newly added RUNVI files listed in **SHA256SUMS.txt**.
 
-| Дія | Комбінація з утримуваним модифікатором |
-| --- | --- |
-| Відкрити меню | L3 + R3 разом |
-| Змінити режим або скасувати трюк | L3 або R3 відповідно |
-| Сальто вперед і назад у FreeRunning | R2 або L2 відповідно |
-| Gainer і Superman у FreeRunning | R1 + L2 або R1 + R2 відповідно |
-
-У меню **L1 / R1** гортають вкладки. **Square** відкриває керування для вибраного режиму, **Cross** підтверджує вибір, **Circle** повертає назад. Для клавіатури це **Space**, **Enter** та **Esc**. Силу вібрації можна змінити в розділі **Система**.
-
-## Якщо щось пішло не так
-
-- **Меню не з’являється.** Перевір VISE Menu та оверлей. У VISE відкрий Extensions → RUNVI.
-- **Герой тільки підстрибує або крутиться на місці.** Перевір, чи вимкнені обидва діагностичні режими Num4 та Num6. Для звичайної гри ввімкни прямий старт.
-- **Трюк переривається.** Перевір простір для приземлення. На стенді за 20 кадрів/с дві спроби Superman із даху відхилено через нестійку опору.
-- **Потрібно повернути попередню версію.** Закрий гру, прибери встановлений скрипт RUNVI й віднови файли зі своєї резервної копії. У [посібнику](docs/Guide.uk.txt) описано, що робити з новими словниками анімацій.
-
-Щоб повідомити про помилку, у папці розпакованого моду запусти команду зі своїм шляхом до гри.
+For a bug report, include the game build, VISE version, character, surface, mode and exact input. Run the following from the extracted package and review the filtered output for private data before sharing an excerpt.
 
 ~~~powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Collect-RUNVI-Log.ps1" -GameRoot "D:\Games\Tequila"
 ~~~
 
-Скрипт виведе шлях до витягу з останнього сеансу. Переглянь його й прибери приватні дані. У зверненні вкажи режим, персонажа, комбінацію кнопок і тип поверхні. Повний журнал гри публікувати не потрібно.
+[Credits](THIRD_PARTY.md) · [Licensing status](NOTICE.md)
 
-[Походження ресурсів](THIRD_PARTY.md) · [Статус ліцензії](NOTICE.md)
+## About the Developer
 
-RUNVI — незалежний фанатський проєкт «Little Bit». Rockstar Games і Take-Two Interactive не беруть участі в його розробці.
+RUNVI is an independent fan-made project developed by Little Bit.
+
+The project is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive.
+
+If you enjoy RUNVI, consider giving the repository a star. It helps other players, modders and animators discover the project.
+
+---
+
+**RUNVI — built for movement, improved by the community.**
+
+Made in Ukraine 🇺🇦
