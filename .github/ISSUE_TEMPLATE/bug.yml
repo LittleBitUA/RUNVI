@@ -1,0 +1,42 @@
+name: Помилка / Bug
+description: Збій, анімація, керування або меню / Runtime, controls or UI
+title: "[Bug] "
+body:
+  - type: input
+    id: builds
+    attributes:
+      label: Версії RUNVI, Tequila, VISE / Versions
+      placeholder: RUNVI 0.35.1, Tequila ..., VISE ...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Де виникла проблема / Area
+      options: [Parkour, FreeRunning, Tricking, Wall Flips, User Mode, Menu, Installer, Other]
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Пристрій, профіль і кнопки / Device, profile and input
+      placeholder: DualSense, GameInput, L1 + R2
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Як повторити / Steps to reproduce
+      description: Укажи персонажа, трюк, поверхню та FPS. Include character, move, surface and FPS.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Що сталося і чого очікували / Actual and expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: excerpt
+    attributes:
+      label: Уривок журналу без приватних даних / Redacted log excerpt
+      description: Прибери особисті дані та локальні шляхи. Do not paste a full vise.log.
+      render: text

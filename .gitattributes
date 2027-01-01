@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+docs/Guide.uk.txt text eol=crlf
+*.png binary
+*.zcd binary
+*.ttf binary
+*.npz binary
+# Release bytes are pinned. Never rewrite line endings in the installed payload.
+scripts/** -text
+mods/** -text
+previews/*.html -text linguist-generated=true
+tests/decoded_actual_landmarks.lua linguist-generated=true
+sdk/** linguist-vendored=true

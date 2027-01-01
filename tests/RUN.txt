@@ -1,0 +1,27 @@
+RUNVI 0.35.1  |  Offline regression suite
+Run from the unpacked directory. The 345 suffixes remain for compatibility.
+Stored decoded landmarks are for the two measured 78-joint profiles.
+These are simulations of VISE, the native game API and controller input.
+No game or real controller is used.
+
+python tests/run345vm.py /path/to/luau
+python tests/run345lua.py
+
+The latter needs liblua5.4. Extra traces use the Lua 5.4 driver.
+python tests/trace.py > trace.log
+python tests/sweep.py > sweep.log
+python tests/drop.py > drop.log
+
+To regenerate in a separate copy (overwrites 108 ZCDs, test landmarks and
+frame/manifest reports), use Python 3.12 with NumPy and SciPy installed.
+python tools/motion35.py
+The motion source archive includes both sets of offsets. No external log
+is required. build_native.py is a support module, not the build entry point.
+Changing runtime files invalidates SHA256SUMS.txt. Test in a copy.
+
+Menu previews are generated in a separate build copy from decoded joints
+and 60 Hz offline traces. Use the original motion source in this archive.
+mkdir -p measure
+RUNVI_MEASURE_DIR=./measure python tools/motion35.py
+python tests/trace.py > trace.log
+python tools/bake_menu.py measure/joints.npz trace.log

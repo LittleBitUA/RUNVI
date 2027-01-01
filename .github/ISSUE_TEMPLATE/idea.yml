@@ -1,0 +1,14 @@
+name: Пропозиція / Feature request
+description: Ідея для трюку, керування або інтерфейсу / Suggest a change
+title: "[Idea] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Що пропонуєш і в якій ситуації це стане в пригоді / Idea and use case
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Режим, умови, кнопки та результат / Mode, conditions, input and result

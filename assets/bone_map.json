@@ -1,0 +1,314 @@
+[
+  {
+    "hash": "0295d8f8",
+    "name": "skel_r_upperarm"
+  },
+  {
+    "hash": "05280537",
+    "name": "skel_l_finger12"
+  },
+  {
+    "hash": "052ea8fa",
+    "name": "skel_l_forearm"
+  },
+  {
+    "hash": "089a8c20",
+    "name": "skel_l_finger10"
+  },
+  {
+    "hash": "0e4a4ee7",
+    "name": "hash_0e4a4ee7"
+  },
+  {
+    "hash": "19e22eab",
+    "name": "skel_l_finger11"
+  },
+  {
+    "hash": "1ab4c1e2",
+    "name": "skel_l_toe20"
+  },
+  {
+    "hash": "20103c31",
+    "name": "skel_r_finger20"
+  },
+  {
+    "hash": "216b0232",
+    "name": "skel_neck0"
+  },
+  {
+    "hash": "229f14a7",
+    "name": "hash_229f14a7"
+  },
+  {
+    "hash": "297a4ebb",
+    "name": "skel_l_finger41"
+  },
+  {
+    "hash": "2b3fa955",
+    "name": "skel_spine3"
+  },
+  {
+    "hash": "3314f242",
+    "name": "skel_l_thigh"
+  },
+  {
+    "hash": "3363e579",
+    "name": "skel_l_upperarm"
+  },
+  {
+    "hash": "34c53e77",
+    "name": "skel_head"
+  },
+  {
+    "hash": "364e7f26",
+    "name": "skel_r_thigh"
+  },
+  {
+    "hash": "3684e7f0",
+    "name": "skel_l_finger13"
+  },
+  {
+    "hash": "369b6551",
+    "name": "skel_l_finger02"
+  },
+  {
+    "hash": "3ab77135",
+    "name": "skel_l_finger40"
+  },
+  {
+    "hash": "3d8f0672",
+    "name": "skel_l_toe10"
+  },
+  {
+    "hash": "3ec3bb37",
+    "name": "skel_l_foot"
+  },
+  {
+    "hash": "3ed3400b",
+    "name": "skel_r_toe10"
+  },
+  {
+    "hash": "3f3e7de1",
+    "name": "skel_r_finger13"
+  },
+  {
+    "hash": "41e5d6a1",
+    "name": "skel_spine0"
+  },
+  {
+    "hash": "48509005",
+    "name": "skel_r_finger12"
+  },
+  {
+    "hash": "4a5811e6",
+    "name": "skel_l_finger32"
+  },
+  {
+    "hash": "4f97de8b",
+    "name": "skel_neck2"
+  },
+  {
+    "hash": "523be7fc",
+    "name": "skel_r_toe20"
+  },
+  {
+    "hash": "5f057d66",
+    "name": "skel_neck1"
+  },
+  {
+    "hash": "664f4c02",
+    "name": "skel_r_finger11"
+  },
+  {
+    "hash": "6686685c",
+    "name": "skel_root"
+  },
+  {
+    "hash": "68824e3a",
+    "name": "skel_l_finger33"
+  },
+  {
+    "hash": "74a5e8af",
+    "name": "skel_r_finger10"
+  },
+  {
+    "hash": "7562ddb9",
+    "name": "skel_l_scapula"
+  },
+  {
+    "hash": "7a213f00",
+    "name": "skel_r_scapula"
+  },
+  {
+    "hash": "7e92b994",
+    "name": "skel_l_toe0"
+  },
+  {
+    "hash": "8133de19",
+    "name": "skel_pelvis"
+  },
+  {
+    "hash": "866389fc",
+    "name": "skel_l_finger31"
+  },
+  {
+    "hash": "8a010d97",
+    "name": "skel_l_finger23"
+  },
+  {
+    "hash": "8b5518cd",
+    "name": "skel_r_finger42"
+  },
+  {
+    "hash": "8babe5a3",
+    "name": "hash_8babe5a3"
+  },
+  {
+    "hash": "8ea496e2",
+    "name": "skel_l_finger21"
+  },
+  {
+    "hash": "9643261b",
+    "name": "skel_l_finger22"
+  },
+  {
+    "hash": "98072d43",
+    "name": "skel_l_finger30"
+  },
+  {
+    "hash": "9869aa6c",
+    "name": "skel_l_finger20"
+  },
+  {
+    "hash": "998a3537",
+    "name": "skel_r_finger43"
+  },
+  {
+    "hash": "9e0fb7af",
+    "name": "skel_spine_root"
+  },
+  {
+    "hash": "a49bbd43",
+    "name": "skel_l_hand"
+  },
+  {
+    "hash": "a54d1d66",
+    "name": "skel_spine5"
+  },
+  {
+    "hash": "a78f21ea",
+    "name": "skel_spine6"
+  },
+  {
+    "hash": "af6f89c0",
+    "name": "skel_l_calf"
+  },
+  {
+    "hash": "afce3373",
+    "name": "skel_r_foot"
+  },
+  {
+    "hash": "b13045dc",
+    "name": "skel_r_clavicle"
+  },
+  {
+    "hash": "b35aba83",
+    "name": "skel_r_hand"
+  },
+  {
+    "hash": "b409b89d",
+    "name": "skel_r_forearm"
+  },
+  {
+    "hash": "b5a06cff",
+    "name": "skel_r_finger30"
+  },
+  {
+    "hash": "bd22fc68",
+    "name": "skel_r_finger41"
+  },
+  {
+    "hash": "bfa6810b",
+    "name": "skel_r_finger31"
+  },
+  {
+    "hash": "c4540470",
+    "name": "skel_l_finger43"
+  },
+  {
+    "hash": "c5ae0503",
+    "name": "skel_r_toe0"
+  },
+  {
+    "hash": "c8638cd9",
+    "name": "skel_r_finger22"
+  },
+  {
+    "hash": "cb058e27",
+    "name": "skel_l_finger01"
+  },
+  {
+    "hash": "d1bd2d01",
+    "name": "skel_r_calf"
+  },
+  {
+    "hash": "d21b25f4",
+    "name": "skel_r_finger32"
+  },
+  {
+    "hash": "d2b32788",
+    "name": "skel_r_finger40"
+  },
+  {
+    "hash": "d69a28fc",
+    "name": "skel_l_finger42"
+  },
+  {
+    "hash": "d70d3104",
+    "name": "skel_r_finger00"
+  },
+  {
+    "hash": "d9922f36",
+    "name": "skel_r_finger23"
+  },
+  {
+    "hash": "dcdeb1d9",
+    "name": "skel_l_finger00"
+  },
+  {
+    "hash": "e07293b0",
+    "name": "skel_spine1"
+  },
+  {
+    "hash": "e1974618",
+    "name": "skel_r_finger02"
+  },
+  {
+    "hash": "f242374f",
+    "name": "skel_spine2"
+  },
+  {
+    "hash": "f3d56a94",
+    "name": "skel_r_finger01"
+  },
+  {
+    "hash": "f60d682c",
+    "name": "skel_r_finger21"
+  },
+  {
+    "hash": "f7b787d4",
+    "name": "hash_f7b787d4"
+  },
+  {
+    "hash": "fa0cc6e4",
+    "name": "skel_spine4"
+  },
+  {
+    "hash": "fb61fbb5",
+    "name": "skel_l_clavicle"
+  },
+  {
+    "hash": "fc3c7a36",
+    "name": "skel_r_finger33"
+  }
+]

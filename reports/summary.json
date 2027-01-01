@@ -1,0 +1,87 @@
+{
+  "mix": "before in-game blending, max local joint change (degrees), simulation at 60 fps",
+  "transitions": {
+    "1": [
+      {
+        "out": "roundat",
+        "into": "flick",
+        "old": 59.9,
+        "new": 7.01,
+        "bone": "r_upperarm"
+      },
+      {
+        "out": "flick",
+        "into": "flick",
+        "old": 44.33,
+        "new": 4.65,
+        "bone": "r_upperarm"
+      },
+      {
+        "out": "flick",
+        "into": "doubleback",
+        "old": 49.64,
+        "new": 6.09,
+        "bone": "l_upperarm"
+      },
+      {
+        "out": "doubleback",
+        "into": "backroll",
+        "old": 61.29,
+        "new": 11.03,
+        "bone": "r_calf"
+      }
+    ],
+    "2": [
+      {
+        "out": "roundat",
+        "into": "flick",
+        "old": 61.38,
+        "new": 7.18,
+        "bone": "l_upperarm"
+      },
+      {
+        "out": "flick",
+        "into": "flick",
+        "old": 45.6,
+        "new": 4.8,
+        "bone": "l_upperarm"
+      },
+      {
+        "out": "flick",
+        "into": "doubleback",
+        "old": 51.93,
+        "new": 6.43,
+        "bone": "l_upperarm"
+      },
+      {
+        "out": "doubleback",
+        "into": "backroll",
+        "old": 60.14,
+        "new": 11.24,
+        "bone": "l_upperarm"
+      }
+    ]
+  },
+  "scenarios": {
+    "trace.log": {
+      "starts": 512,
+      "confirmed": 550,
+      "refusals": [
+        [
+          "1,20,2,superroof",
+          "fk_superman landing footprint unstable"
+        ],
+        [
+          "2,20,2,superroof",
+          "fk_superman landing footprint unstable"
+        ]
+      ]
+    },
+    "sweep.log": {
+      "starts": 50,
+      "confirmed": 50,
+      "refusals": []
+    }
+  },
+  "dropouts": 40
+}

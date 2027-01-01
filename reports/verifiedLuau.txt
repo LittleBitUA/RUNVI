@@ -1,0 +1,288 @@
+PASS disabled does not start
+PASS unknown model or missing dictionary fails without jump
+PASS unloaded clip is buffered automatically and starts on ready
+PASS all five profiles are distinct and Backflip is negative along heading
+PASS all eight ground gameplay clips use real simulated gravity and measured direction at 20/30/60/120 FPS
+PASS moving takeoff carries bounded momentum, rechecks current path
+PASS stationary Backflip at rotated facing requests world-correct direction
+PASS three swept segments checked before native takeoff, obstruction in middle blocks it
+PASS unknown ground blocks movement without native jump
+PASS destination footprint rejects a cliff/edge
+PASS native jump not observed: no impulse or fake clip
+PASS preflight speed increase rejects only this trick; mod remains enabled
+PASS in-air path obstruction prevents impulse after native jump
+PASS 0.30.4 regression: no direction despite impulse refuses to show a fake flip
+PASS engine suppresses physical motion after secondary: no repeated impulse/no score
+PASS false air flag still uses measured clearance after native takeoff
+PASS physics-only control tracks flight for all profiles with no animation or score
+PASS short descending rooftop does not inject a second jump/impulse
+PASS descending rooftop uses lower surface and preserves momentum
+PASS all ten stationary previews on two rigs at 20/30/60/120 FPS
+PASS natural early blend-out at .92 is accepted, actual interruption at .88 is not
+PASS duplicate frame and repeated phase cannot qualify two-frame shape
+PASS phase stall cancels action without disabling script
+PASS large downward velocity is never a settled contact
+PASS release acknowledgement blocks next until named clip absent; retries scoped
+PASS preview interrupted by movement performs no velocity request
+PASS rejected native animation stops only requested name; no global cleanup
+PASS Num4 clears buffered gameplay input instead of reinterpreting it as preview
+PASS three simultaneous inputs queue in deterministic order and do not disappear
+PASS two inputs during pending release both survive
+PASS buffered ground chain uses separate directional takeoffs after confirmed contacts
+PASS temporary queue delay preserves subsequent command until safe
+PASS injected Touchpad API exception leaves keyboard usable
+PASS controller disconnect removes its queued move but keeps active keyboard move
+PASS Create plus Circle executes direct physical binding; disconnect cancels
+PASS Touchpad plus Square direct Backflip on supported controller mock
+PASS model changes on same handle abort named clip
+PASS capture preserves fourteen complete 78-joint logs
+PASS incomplete rigs rejected before movement
+PASS high rooftop flight buffers a second compatible clip without additional lift
+PASS unexpected stronger gravity must either confirm real landing or reject, never manufacture motion
+PASS water, ragdoll, parachute and vehicle states abort without velocity writes
+PASS cancel during native takeoff does not create extra jump or clear other game tasks
+PASS ground probe refreshes when displacement exceeds .16m
+PASS no full-body animation after actual short flight: no fake land success
+PASS flat floor rejects Blansh; standing roll refuses fake animation
+PASS Blansh facing away from a checked drop travels backward
+PASS Rooftop starts from grounded run-up with lower landing
+PASS menu tabs navigate and mode selection works
+PASS native notice fallback when HUD draw is absent
+PASS roll buffers only in a real descent and expires or clears on unsafe state
+PASS high impact outside checked bound does not launch or fake animation
+PASS rolling touchdown transfers observed motion at most once, without pose overrides
+PASS HUD renders actual brand and title; direct binding remap swaps and persists
+PASS DualSense modifier with both sticks opens settings and D-pad navigates
+PASS sprinting approach preserves a forward velocity above walking speed
+PASS opposed air direction refuses to manufacture a direction reversal
+PASS right analog trigger adds forward flip, half squeeze does not launch, held does not repeat
+PASS left analog trigger adds backward flip and refuses held-before-modifier activation
+PASS digital-only trigger fallback is one shot and releases on button up
+PASS vibration follows observed physical action, not request or preview, and obeys setting
+PASS vibration strength scales native frequency and never writes trigger effect
+PASS native shake failure isolated from physical trick and other attempts
+PASS manual cancel stops only a still-active owned vibration
+PASS keyboard tricks do not vibrate a connected controller
+PASS migration preserves old custom trigger assignment rather than overriding it
+PASS controller landing roll haptics occur only after actual contact and recover
+PASS second trigger layer uses Gainer and Superman without triggering default R1 vault
+PASS short haptic pulses remain event-based at 20,30,60,120 FPS
+PASS 0.32 sideleft direction and verified landing / both rigs at 20,30,60,120 Hz
+PASS 0.32 sideleft preview / both rigs no velocity
+PASS 0.32 sideleft pad chord single action + rumble
+PASS 0.32 sideright direction and verified landing / both rigs at 20,30,60,120 Hz
+PASS 0.32 sideright preview / both rigs no velocity
+PASS 0.32 sideright pad chord single action + rumble
+PASS 0.32 pike direction and verified landing / both rigs at 20,30,60,120 Hz
+PASS 0.32 pike preview / both rigs no velocity
+PASS 0.32 pike pad chord single action + rumble
+PASS 0.32 flash direction and verified landing / both rigs at 20,30,60,120 Hz
+PASS 0.32 flash preview / both rigs no velocity
+PASS 0.32 flash pad chord single action + rumble
+PASS 0.32 back720 direction and verified landing / both rigs at 20,30,60,120 Hz
+PASS 0.32 back720 preview / both rigs no velocity
+PASS 0.32 back720 pad chord single action + rumble
+PASS 0.32 droptuck direction and verified landing / both rigs at 20,30,60,120 Hz
+PASS 0.32 droptuck preview / both rigs no velocity
+PASS 0.32 droptuck pad chord single action + rumble
+PASS drop tuck still needs a ledge on level ground
+PASS 720 rejects straight-layout somersault with shoulder rotation removed
+PASS sideways travel rotates with heading and keeps run momentum
+PASS airborne side trick has no extra impulse and requires lateral motion
+PASS mode hotkey skips unavailable WaterSplash
+PASS 0.31.1 profiles keep custom keyboard and pad bindings before allocating new defaults
+PASS short flight and slow dictionary load cannot become an unrequested ground takeoff
+PASS Front Pike -> buffered roll -> Side Flip R without a new jump for the roll
+PASS wall exit wallback two measured steps before push / both models 20 30 60 120
+PASS wall exit wallback pad and vibration
+PASS wall exit wallflash two measured steps before push / both models 20 30 60 120
+PASS wall exit wallflash pad and vibration
+PASS wall exit wallpike two measured steps before push / both models 20 30 60 120
+PASS wall exit wallpike pad and vibration
+PASS wall exit requires run up and stable vertical plane / headroom / exit
+PASS wall exit requires fresh surface after native takeoff
+PASS lost plane, no visible step, suppressed lift and cancellation cannot push or score
+PASS Parkour key 2 maps to wall backflip, action deferred across mode change
+PASS Tricking keys 1 and 4 map to single twist and forward layout / both rigs, four speeds
+PASS Tricking 3 uses run-up 720 and User Mode has both wall and ground bindings
+PASS all banks have unique nonempty keys and pad chords; six mode identities
+PASS each playable mode draws its own HUD and first bindings, no nil color
+PASS wall trigger R2 differs from FreeRunning and Tricking R2, no repeat
+PASS 0.31 ground and rooftop bindings migrate to Parkour and User Mode
+PASS FRS layout keys unique per mode and old layout survives
+PASS FRS physical turn 2 rigs x 20/30/60/120
+PASS FRS physical monkeygainer 2 rigs x 20/30/60/120
+PASS FRS physical reverse 2 rigs x 20/30/60/120
+PASS FRS physical handstand 2 rigs x 20/30/60/120
+PASS FRS physical overbah 2 rigs x 20/30/60/120
+PASS FRS physical front540 2 rigs x 20/30/60/120
+PASS FRS physical flyroll 2 rigs x 20/30/60/120
+PASS FRS physical tsuka 2 rigs x 20/30/60/120
+PASS FRS physical palmdrop 2 rigs x 20/30/60/120
+PASS FRS physical flick 2 rigs x 20/30/60/120
+PASS FRS physical wallleg 2 rigs x 20/30/60/120
+PASS FRS physical wallgainer 2 rigs x 20/30/60/120
+PASS FRS physical rayden 2 rigs x 20/30/60/120
+PASS FRS physical palmside 2 rigs x 20/30/60/120
+PASS FRS physical palm 2 rigs x 20/30/60/120
+PASS FRS physical palmblansh 2 rigs x 20/30/60/120
+PASS FRS physical wallroll 2 rigs x 20/30/60/120
+PASS FRS physical steep 2 rigs x 20/30/60/120
+PASS FRS physical accuracy 2 rigs x 20/30/60/120
+PASS FRS physical monkey 2 rigs x 20/30/60/120
+PASS FRS physical dash 2 rigs x 20/30/60/120
+PASS FRS physical speed 2 rigs x 20/30/60/120
+PASS FRS physical cork 2 rigs x 20/30/60/120
+PASS FRS physical frog 2 rigs x 20/30/60/120
+PASS FRS physical gainerfull 2 rigs x 20/30/60/120
+PASS FRS physical inward 2 rigs x 20/30/60/120
+PASS FRS physical inside 2 rigs x 20/30/60/120
+PASS FRS physical bomb 2 rigs x 20/30/60/120
+PASS FRS physical superman 2 rigs x 20/30/60/120
+PASS FRS physical doubleback 2 rigs x 20/30/60/120
+PASS FRS physical fullback 2 rigs x 20/30/60/120
+PASS FRS physical wallfront 2 rigs x 20/30/60/120
+PASS FRS physical wallside 2 rigs x 20/30/60/120
+PASS FRS physical doublewall 2 rigs x 20/30/60/120
+PASS FRS physical wallfull 2 rigs x 20/30/60/120
+PASS FRS physical wall720 2 rigs x 20/30/60/120
+PASS Monkey rejects no barrier, wide box, overhead obstruction and tall fence
+PASS no water move on flat ground or disabled Splash
+PASS native springboard once only above deep water, dry/wide/disabled/shallow reject
+PASS timed C on descent brakes only once, unarmed or disabled never brakes
+PASS running C roll and DualSense Monkey
+PASS ground support refuses obstruction, turn requires measured heading
+PASS FRS binding map matches all 48 positions from v2.25 including context-only moves
+PASS FRS variations stored in menu, no water mode and independent sprint settings
+PASS read-only FALL_OBS measures HP delta and rejects repeated brakes
+PASS DIRECT turn ground, 2 rigs x 20/30/60/120
+PASS DIRECT monkeygainer rail, 2 rigs x 20/30/60/120
+PASS DIRECT reverse rail, 2 rigs x 20/30/60/120
+PASS DIRECT dash rail, 2 rigs x 20/30/60/120
+PASS DIRECT speed rail, 2 rigs x 20/30/60/120
+PASS DIRECT frog ground, 2 rigs x 20/30/60/120
+PASS DIRECT inward ledge, 2 rigs x 20/30/60/120
+PASS DIRECT inside ledge, 2 rigs x 20/30/60/120
+PASS DIRECT bomb pool, 2 rigs x 20/30/60/120
+PASS DIRECT fullback ground, 2 rigs x 20/30/60/120
+PASS DIRECT droptuck ledge, 2 rigs x 20/30/60/120
+PASS DIRECT flash ground, 2 rigs x 20/30/60/120
+PASS DIRECT back ground, 2 rigs x 20/30/60/120
+PASS DIRECT front ground, 2 rigs x 20/30/60/120
+PASS DIRECT gainer ground, 2 rigs x 20/30/60/120
+PASS DIRECT superman ground, 2 rigs x 20/30/60/120
+PASS DIRECT overbah ground, 2 rigs x 20/30/60/120
+PASS DIRECT flyroll run, 2 rigs x 20/30/60/120
+PASS DIRECT tsuka run, 2 rigs x 20/30/60/120
+PASS DIRECT front540 run, 2 rigs x 20/30/60/120
+PASS DIRECT sideright ground, 2 rigs x 20/30/60/120
+PASS DIRECT sideleft ground, 2 rigs x 20/30/60/120
+PASS DIRECT layout ground, 2 rigs x 20/30/60/120
+PASS DIRECT pike ground, 2 rigs x 20/30/60/120
+PASS DIRECT monkey rail, 2 rigs x 20/30/60/120
+PASS DIRECT blansh ledge, 2 rigs x 20/30/60/120
+PASS DIRECT superman pool, 2 rigs x 20/30/60/120
+PASS DIRECT doubleback ground, 2 rigs x 20/30/60/120
+PASS DIRECT backfull ground, 2 rigs x 20/30/60/120
+PASS DIRECT back720 run, 2 rigs x 20/30/60/120
+PASS DIRECT cork run, 2 rigs x 20/30/60/120
+PASS DIRECT gainerfull ground, 2 rigs x 20/30/60/120
+PASS DIRECT accuracy ground, 2 rigs x 20/30/60/120
+PASS DIRECT rejection or missing play confirmation never starts movement
+PASS DIRECT stop promptly if the engine refuses to move
+PASS DIRECT preview, explicit physics probe and ordinary jump stay independent
+PASS DIRECT actual VISE stop mid-flight or cancellation stops all corrections
+PASS DIRECT no blind path when obstacle present, new, or cast unavailable
+PASS DIRECT repeated phase advances clock, duplicate frame never writes
+PASS DIRECT modifier + R2 on simulated controller launches primary
+PASS DIRECT menu switch persists and recovers legacy A/B path
+PASS DIRECT two buffered controls survive task release and real simulated contact
+PASS DIRECT wall wallback 2 rigs x 20/30/60/120
+PASS DIRECT wall wallflash 2 rigs x 20/30/60/120
+PASS DIRECT wall wallpike 2 rigs x 20/30/60/120
+PASS DIRECT wall wallfront 2 rigs x 20/30/60/120
+PASS DIRECT wall wallside 2 rigs x 20/30/60/120
+PASS DIRECT wall wallleg 2 rigs x 20/30/60/120
+PASS DIRECT wall wallgainer 2 rigs x 20/30/60/120
+PASS DIRECT wall rayden 2 rigs x 20/30/60/120
+PASS DIRECT wall palmside 2 rigs x 20/30/60/120
+PASS DIRECT wall palm 2 rigs x 20/30/60/120
+PASS DIRECT wall palmblansh 2 rigs x 20/30/60/120
+PASS DIRECT wall doublewall 2 rigs x 20/30/60/120
+PASS DIRECT wall wallfull 2 rigs x 20/30/60/120
+PASS DIRECT wall wall720 2 rigs x 20/30/60/120
+PASS DIRECT wall wallroll 2 rigs x 20/30/60/120
+PASS DIRECT wall steep 2 rigs x 20/30/60/120
+PASS DIRECT wall needs measured contact before exit
+PASS DIRECT standing supports retain primary playback without travel
+PASS DIRECT visibly marks probe and preview even between attempts
+PASS DIRECT input during clear, missing clip and scene change cannot force a move
+PASS DIRECT rolls use actual descent after handoff
+PASS FLOW standing and walking cork on both rigs without run-up
+PASS FLOW standing and walking back720 on both rigs without run-up
+PASS FLOW standing and walking front540 on both rigs without run-up
+PASS FLOW standing and walking flyroll on both rigs without run-up
+PASS FLOW standing and walking tsuka on both rigs without run-up
+PASS FLOW continuous ballistic time while the animation phase briefly repeats
+PASS FLOW interruption after movement never continues a deferred chain
+PASS FLOW cork to cork at rest receives next input on contact
+PASS FLOW coast forward into real contact without any post-contact pushes
+PASS TRICKING Flick needs real backward movement on both rigs at four tick rates
+PASS TRICKING Flick refuses rear obstacle, water, drop or missing movement
+PASS TRICKING L1 on GameInput reaches both layers without a jump
+PASS TRICKING L1 shortcut respects settings, edge order and backend
+PASS TRICKING pool Backflip and Front Flip, low arc, no long freefall
+PASS TRICKING standing Flyroll does not lose a shortened last step
+PASS TRICKING contact flex after release needs two grounded samples, never an air catch
+PASS keyboard and idle no controller, groups 0 and 2 every frame
+PASS capture available while RUNVI gameplay disabled
+PASS held gamepad during close, release guard and no queued trick
+PASS held keyboard across Escape and bounded recovery
+PASS loss of renderer cannot cause invisible capture
+PASS quick bindings, repeat, page step and tab memory
+PASS direct keyboard input requires confirmation and permits cancel
+PASS DualSense direct button listen, then confirm with Cross
+PASS reset confirmation can be cancelled without erasing user keys
+PASS frame guard also when gameplay chord suppression is off
+PASS GameInput L1 and both stick buttons, analog page step and no held retrigger
+PASS native error visible once, recovery and closing still work
+PASS remap warns about collision before swapping
+PASS all menu rows render for each active profile with both devices
+PASS normal action resumes after release and raw pad cannot replay a trigger
+PASS open and close by shortcut while waiting for DualSense input
+PASS long button listen timeout and unplug keep keyboard usable
+PASS 345 both orders of staggered stick clicks with either modifier
+PASS 345 single clicks fire once on release or timeout, never on disconnect
+PASS 345 new buttons after menu dismissal do not extend exit lock
+PASS 345 reserved create leaves capture, circle goes back
+PASS 345 suppress both pause actions for explicitly remapped Options
+PASS 345 digital trigger with a noisy analog rest can fire exactly once
+PASS 345 gameplay resumes after extension activity
+PASS 345 system picker never accepts a reserved trick key
+PASS 345 expired combo gives full points on next precision jump
+PASS 345 Accuracy, Superman, Front and Side have a loaded launch and release on both rigs
+PASS 345 continuing to hold W when the menu closes never stalls steering or a new trick
+PASS 345 preserve selected mode on Home re-enable
+PASS 346 rejects flat, missing, narrow and high lip without animation
+PASS 346 lip moves forward and down across both rigs
+PASS 346 RoundAt forward turn and plant on both rigs
+PASS 346 Flick spam allows Double Backflip and skips neutral rest
+PASS 346 RoundAt Flick Flick Double Backflip backward roll
+PASS 346 bomb is folded at entry
+PASS 346 DualSense GameInput roundat to flick to double to backroll
+PASS 346 loss of lip on recheck aborts before travel
+PASS 346 side flip water short arc, no stalled position past launch
+PASS 346 verified release at early native end over flat ground
+PASS 346 friction fallback requires measured roll and dry floor
+PASS 350 bridge two missing flags only with measured phase advance
+PASS 350 no guessed movement after task and phase both disappear
+PASS 350 exact board hash and dry water protection
+PASS 350 no vault credit for high or single hand on a two-handed plant
+PASS 350 diagnostic candidates do not play animations
+PASS 351 language change persists, invalidates display cache
+PASS 351 GameInput hints track modifier and R1
+PASS 351 scrub all preview samples on both rigs without gameplay
+PASS 351 animation progress, pause, no-line fallback and device change
+PASS 351 bilingual menu scroll, picker and narrow screens
+PASS 351 explicit false heading result cancels turn
+TOTAL 287/287
