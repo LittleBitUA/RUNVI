@@ -8,6 +8,13 @@
 
 ![Українське меню RUNVI з вибраним режимом FreeRunning](docs/images/modes.png)
 
+
+## Gameplay Showcase / Demonstration
+
+[![RUNVI Gameplay Showcase](https://img.youtube.com/vi/gHiT6XoZjgk/maxresdefault.jpg)](https://youtu.be/gHiT6XoZjgk)
+
+[YouTube](https://youtu.be/gHiT6XoZjgk)
+
 ## Який файл завантажити
 
 У розділі **Releases → v0.35.1 → Assets** вибери потрібний архів.
@@ -78,4 +85,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Collect-RUNVI-Log.ps1
 
 [Походження ресурсів](THIRD_PARTY.md) · [Статус ліцензії](NOTICE.md)
 
-RUNVI — незалежний фанатський проєкт «Little Bit». Rockstar Games і Take-Two Interactive не беруть участі в його розробці.
+RUNVI — незалежний фанатський проєкт «BIDLOV». Rockstar Games і Take-Two Interactive не беруть участі в його розробці.

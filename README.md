@@ -11,6 +11,15 @@
 
 [Download RUNVI](https://github.com/LittleBitUA/RUNVI/releases) · [Report a bug](https://github.com/LittleBitUA/RUNVI/issues) · [Contribute](https://github.com/LittleBitUA/RUNVI/pulls)
 
+
+## Gameplay Showcase
+
+Watch RUNVI in action! This video demonstrates the current experimental parkour and freerunning system.
+
+[![RUNVI Gameplay Showcase](https://img.youtube.com/vi/gHiT6XoZjgk/maxresdefault.jpg)](https://youtu.be/gHiT6XoZjgk)
+
+[Watch on YouTube](https://youtu.be/gHiT6XoZjgk)
+
 ## Current Development Status
 
 > [!IMPORTANT]
@@ -98,7 +107,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Collect-RUNVI-Log.ps1
 
 ## About the Developer
 
-RUNVI is an independent fan-made project developed by Little Bit.
+RUNVI is an independent fan-made project developed by BIDLOV.
 
 The project is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive.
 
