@@ -118,3 +118,10 @@ If you enjoy RUNVI, consider giving the repository a star. It helps other player
 **RUNVI — built for movement, improved by the community.**
 
 Made in Ukraine 🇺🇦
+
+
+### Development in progress: Superman
+
+- [Watch the updated Superman trick](https://youtu.be/hvMSjy0T6WQ)
+
+Smoother running takeoffs and landings are currently in development.
