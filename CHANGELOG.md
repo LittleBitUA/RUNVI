@@ -1,3 +1,8 @@
+## 0.0.1 — Native Motion (2027-01-02)
+
+First full public release in the new 0.0.x line, based on Preview 19. Full clean installer, verified backups and rollback, refined animation bank, running vault, wall and landing corrections, optional native shoulder roll, compact UI. 482/482 offline checks in Lua and Luau; in-game verification pending.
+
+
 # Зміни
 
 ## 0.35.1 · попередній випуск

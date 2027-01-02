@@ -6,3 +6,6 @@
 - FreeRunning Story inspired the alternative keyboard layout. Surfnida, OStimGTA and VISF were technical references. The [hash database](https://github.com/NotHGM/gta6-hash-database) informed optional dictionary probes. These projects are not dependencies.
 
 The release excludes game executables, the VISE loader, raw gameplay footage, personal calibration logs and third-party mod packs. Game and controller names belong to their respective owners.
+
+- NSM 2.0 and FreeRunning Story were studied as motion and interaction references; no original animation banks or scripts from them are distributed.
+- Parkour 1.2.1 by seenoo ([project](https://github.com/seenoo010/gta6-parkour), MIT) informed the optional native shoulder-roll approach. RUNVI uses its own code to select and observe the game-owned animation; seenoo's code and assets are not included.

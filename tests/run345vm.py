@@ -10,6 +10,7 @@ root=pathlib.Path(__file__).resolve().parents[1]
 read=lambda x:(root/x).read_text(encoding='utf-8')
 fixture=read('tests/rig_fixture.lua').replace('math.atan(','math.atan2(')
 dec=read('tests/decoded_actual_landmarks.lua')
+extra=read('tests/additional_landmarks.lua')
 source=read('scripts/runvi_30.luau')
 test=read('tests/cached345.lua')
 test=test[test.index('local function eq'):]
@@ -34,5 +35,5 @@ def literal(s):
     return '[====['+s+']====]'
 with tempfile.TemporaryDirectory() as folder:
     path=pathlib.Path(folder)/'test32.luau'
-    path.write_text('local tests,passed=0,0\nlocal rigFixture=assert(loadstring('+literal(fixture)+'))()\nlocal decoded=assert(loadstring('+literal(dec)+'))()\nlocal source='+literal(source)+'\n'+test,encoding='utf8')
+    path.write_text('local tests,passed=0,0\nlocal rigFixture=assert(loadstring('+literal(fixture)+'))()\nlocal decoded=assert(loadstring('+literal(dec)+'))()\nlocal add=assert(loadstring('+literal(extra)+'))();for m,r in pairs(add) do for k,v in pairs(r) do decoded[m][k]=v end end\nlocal source='+literal(source)+'\n'+test,encoding='utf8')
     raise SystemExit(subprocess.run([str(args.cli.resolve()),str(path)]).returncode)

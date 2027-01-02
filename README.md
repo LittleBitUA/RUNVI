@@ -1,127 +1,64 @@
-# RUNVI — Parkour & Freerunning Mod for GTA VI
+# RUNVI 0.0.1 — Parkour & Freerunning for GTA VI
 
-**A working, playable experimental parkour and freerunning mod for Grand Theft Auto VI single-player on Windows, powered by Tequila and VISE.**
+**Developed by BIDLOV**
 
-![Version](https://img.shields.io/badge/version-0.35.1-blue)
-![Development](https://img.shields.io/badge/status-early%20development-orange)
-![Platform](https://img.shields.io/badge/platform-Windows-blue)
-![Contributions](https://img.shields.io/badge/contributions-welcome-brightgreen)
+[Українська](README.uk.md) · [Downloads](https://github.com/LittleBitUA/RUNVI/releases/latest) · [Report a bug](https://github.com/LittleBitUA/RUNVI/issues)
 
-**English** | [Українська](README.uk.md)
+RUNVI adds acrobatic parkour, freerunning and tricking to single-player GTA VI on Windows with Tequila and VISE. This is the first full public release under the new 0.0.x version line, based on development Preview 19. It is still an evolving fan project: movement depends on geometry, frame rate and the game’s animation system, and the final package has not been independently playtested in Tequila.
 
-[Download RUNVI](https://github.com/LittleBitUA/RUNVI/releases) · [Report a bug](https://github.com/LittleBitUA/RUNVI/issues) · [Contribute](https://github.com/LittleBitUA/RUNVI/pulls)
+## What is included
 
+- Parkour, FreeRunning, Tricking, Wall Flips and User Mode, with configurable keyboard and DualSense bindings.
+- Running vault scanning, wall interactions, flips, landing rolls and a running slide.
+- Original animation bank for both supported character rigs; 126 clips across 124 ZCD files (including experimental and diagnostic data).
+- Updated motion for front/back/side flips, Gainer, Blansh and slide; a compact in-game interface with animated move previews and Ukrainian language.
+- Optional game-native shoulder roll, when the native dictionary and an appropriate dry landing are available. The existing custom roll remains the fallback.
+- Dry landing timing, verified wall contact and improved vault probes. Moves can still be rejected when safe contact cannot be confirmed.
 
-## Gameplay Showcase
+Development videos: [original showcase](https://youtu.be/gHiT6XoZjgk) · [Superman development](https://youtu.be/hvMSjy0T6WQ).
 
-Watch RUNVI in action! This video demonstrates the current experimental parkour and freerunning system.
+## Installation from scratch
 
-[![RUNVI Gameplay Showcase](https://img.youtube.com/vi/gHiT6XoZjgk/maxresdefault.jpg)](https://youtu.be/gHiT6XoZjgk)
-
-[Watch on YouTube](https://youtu.be/gHiT6XoZjgk)
-
-## Current Development Status
-
-> [!IMPORTANT]
-> RUNVI is a functional and playable mod, but it is still in early development. The current animations are rough, some movements look unnatural, and animation transitions need significant improvements.
-
-The core parkour system works. However, the project is far from its intended level of visual quality and gameplay polish.
-
-Our goal is to build a responsive, enjoyable and visually convincing parkour system that feels like a natural extension of GTA VI.
-
-## Help Wanted — Animators and Modders Welcome!
-
-**Animation quality is currently our biggest challenge.**
-
-We are looking for people with experience in GTA modding, animation development, character movement systems and game scripting who would like to help improve RUNVI.
-
-We would particularly appreciate help with:
-
-- Improving existing parkour and freerunning animations.
-- Creating new, more natural animations.
-- Animation blending and smooth transitions.
-- Root motion and movement synchronization.
-- Wall interactions, vaults and obstacle detection.
-- Landing, rolling and recovery animations.
-- VISE and Luau scripting.
-- Controller compatibility.
-- Gameplay testing and performance improvements.
-
-Even if you are not a developer, you can still help by sharing gameplay recordings, reporting bugs, testing different configurations or suggesting improvements.
-
-If you know how to improve any part of RUNVI, please get involved!
-
-[Open an issue](https://github.com/LittleBitUA/RUNVI/issues) or [submit a pull request](https://github.com/LittleBitUA/RUNVI/pulls).
-
-**Let's build a better parkour system together.**
-
-## About RUNVI
-
-RUNVI introduces arcade-style parkour, freerunning, tricking and acrobatic movement to GTA VI.
-
-The project focuses on giving players more freedom of movement through customizable tricks, movement modes and controller support.
-
-Chain a vault into a flip and time a roll before landing. Each move has a separate binding. Walls, ledges, vaults and water entries depend on the surrounding geometry. Choose Parkour, FreeRunning, Tricking, Wall Flips or your own User Mode.
-
-![Mode selection with Ukrainian text](docs/images/modes.png)
-
-**v0.35.1 is an experimental pre-release.** The scripts and animation packs have been checked offline. Gameplay in Tequila and a physical DualSense still need confirmation for this build.
-
-## Install
-
-1. Close the game. Install [VISE for Windows](https://github.com/letilav0/VISE/releases/latest) with Luau, VFS and VISE Menu.
-2. In **Releases → v0.35.1 → Assets**, download **RUNVI_0.35.1_Windows.zip**. Extract it to a separate folder. The optional **RUNVI_0.35.1_Previews.zip** contains two offline browser previews. Verify both downloads with **RUNVI_0.35.1_SHA256SUMS.txt**.
-3. Open PowerShell in the extracted Windows package. Replace the example path with the folder containing both **tequila.exe** and **vise_core.dll**.
+1. Install Tequila and a compatible [VISE](https://github.com/letilav0/VISE/releases) with Luau, VFS and VISE Menu. These are not bundled. Close the game and launcher.
+2. Download **RUNVI_0.0.1_Windows.zip** from [v0.0.1](https://github.com/LittleBitUA/RUNVI/releases/tag/v0.0.1) and extract it into a separate folder. No previous RUNVI version is required.
+3. Open PowerShell in the extracted folder. Substitute the path of your Tequila installation:
 
 ~~~powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Install-RUNVI.ps1" -GameRoot "D:\Games\Tequila"
 ~~~
 
-The installer checks 117 files before copying them and backs up replaced files to **%LOCALAPPDATA%\RUNVI\Backups**. Keep the printed backup path.
+The installer verifies all 208 payload files and backs up any known previous files it replaces. It supports fresh and recognized v0.35.1 / Preview 7–19 installations. It refuses unknown modified RUNVI files and competing scripts instead of overwriting them. Config, saves and other mods are not touched. If your launcher uses both root and native layouts, Auto detects an existing native runtime/layout; use `-Layout Both` explicitly only if that is your setup.
 
-4. Load a save and press **Home** once. Enable Num Lock, then open the menu with **Numpad 8**. English is the default. Choose **Display → Language / Мова** to change it.
+## Controls and usage
 
-## Controls
+- **Home** enables or disables RUNVI. **Num8** opens the menu; **Num5** switches mode; **Num0** cancels. Enable Num Lock.
+- **Left Ctrl** starts a slide while running. In Parkour, use **Num3** for Monkey and the displayed binding for other vaults. Press the roll binding during descent.
+- Hold your configured DualSense modifier (Create/Share or Touchpad); modifier + L3 + R3 opens the menu. Delete switches modifier. Bindings, R2/L2, vibration, language and display are configurable.
+- In the menu: Tab or L1/R1 switches tabs; Space/Square edits, Enter/Cross confirms, Esc/Circle returns. For Ukrainian, choose Display → Language / Мова.
+- Use the current in-game binding list rather than relying on old screenshots. Num4/Num6 are diagnostics, not gameplay modes. Disable those and enable Direct Launch for normal tricks.
+- For a vault, approach while running and press its assigned key toward a suitable obstacle; geometry and actual support remain required. Use at your own discretion in single-player, not missions or multiplayer.
 
-- **Numpad 5** switches modes. **Numpad 0** cancels a move. Use the top number row for tricks.
-- With FRS Keys on, try **8** for a front flip, **1** for a backflip, **L** for Gainer and **N** for Superman in FreeRunning. In Parkour, press **Q** near a low rail for Monkey and **C** just before landing for a roll.
-- Hold **Create** on DualSense. **L1** is an alternative with GameInput and L1 GameInput enabled. Press **Delete** on the keyboard to switch between Create and Touchpad. Some backends cannot detect Touchpad clicks.
-- With the modifier held, press **L3 + R3** together for the menu. In FreeRunning, **R2** starts a front flip, **L2** a backflip, **R1 + L2** a Gainer and **R1 + R2** a Superman.
-- In the menu, press **Tab** or **L1 / R1** to change tabs, **Space / Square** to edit bindings, **Enter / Cross** to confirm and **Esc / Circle** to go back. **System** controls rumble. **Display** controls the HUD, previews, water entries and springboards.
+## Troubleshooting and rollback
 
-![Bindings for both devices with a move preview](docs/images/controls.png)
+If moves conflict with a separate parkour mod, close the game and disable that mod yourself; RUNVI will never modify it. For a new install, no older RUNVI script is needed. For rollback, use the backup path printed by the installer:
 
-## Troubleshooting
+~~~powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Restore-RUNVI.ps1" -GameRoot "D:\Games\Tequila" -BackupPath "C:\Users\YOU\AppData\Local\RUNVI\Backups\BACKUP"
+~~~
 
-For an invisible menu, check VISE Menu and the overlay. For animation-only or jump-only behavior, check that both Numpad 4 and Numpad 6 diagnostic modes are off and Direct Launch is enabled. Low frame rates and uneven landing surfaces may cause a move to be rejected.
-
-To roll back, close the game, remove the new **scripts/runvi_30.luau** and copy the contents of the backup folder into the same game root. Files that did not exist before installation have no backup. Remove only newly added RUNVI files listed in **SHA256SUMS.txt**.
-
-For a bug report, include the game build, VISE version, character, surface, mode and exact input. Run the following from the extracted package and review the filtered output for private data before sharing an excerpt.
+Only the files changed by that installation are restored/removed; it rejects files that changed afterwards.
+For a bug report include game, runner/VISE version, character, exact binding, frame rate and surface. Review logs before sharing:
 
 ~~~powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\Collect-RUNVI-Log.ps1" -GameRoot "D:\Games\Tequila"
 ~~~
 
-[Credits](THIRD_PARTY.md) · [Licensing status](NOTICE.md)
+Optional update notification checker (no automatic download/install): `Check-RUNVI-Updates.ps1 -GameRoot "D:\Games\Tequila"`.
 
-## About the Developer
+## Status and credits
 
-RUNVI is an independent fan-made project developed by BIDLOV.
+482/482 deterministic tests passed in both Lua 5.4 and Luau; the installer was verified on disposable filesystem fixtures. This is not an in-game or multiplayer certification. Animation contributions and useful bug reports are welcome.
 
-The project is not affiliated with, endorsed by or sponsored by Rockstar Games or Take-Two Interactive.
+[Credits](THIRD_PARTY.md) · [Licensing](NOTICE.md)
 
-If you enjoy RUNVI, consider giving the repository a star. It helps other players, modders and animators discover the project.
-
----
-
-**RUNVI — built for movement, improved by the community.**
-
-Made in Ukraine 🇺🇦
-
-
-### Development in progress: Superman
-
-- [Watch the updated Superman trick](https://youtu.be/hvMSjy0T6WQ)
-
-Smoother running takeoffs and landings are currently in development.
+Independent fan project, not affiliated with Rockstar Games or Take-Two Interactive. Developed by BIDLOV. Made in Ukraine 🇺🇦.
